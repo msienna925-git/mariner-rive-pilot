@@ -8,7 +8,7 @@
   var BASE = 'https://cdn.jsdelivr.net/gh/msienna925-git/mariner-rive-pilot@master/';
   var JS = BASE + 'rive.js';
   var WASM = BASE + 'rive.wasm';
-  var RIV = BASE + 'rive-pilot.riv';
+  var RIV = BASE + 'rive-pilot.riv?v=20261201b';
 
   function boot() {
     var host = document.querySelector('.malo-boats');
