@@ -1,6 +1,7 @@
 (function () {
   var params = new URLSearchParams(location.search);
-  if ((params.get('hero') || '').toLowerCase() !== 'rive') return;
+  var mode = (params.get('hero') || '').toLowerCase();
+  if (mode !== 'rive' && mode !== 'rive-sil') return;
   if (window.matchMedia('(max-width:900px)').matches) return;
   if (window.__maloRivePilot) return;
   window.__maloRivePilot = true;
@@ -8,7 +9,7 @@
   var BASE = 'https://cdn.jsdelivr.net/gh/msienna925-git/mariner-rive-pilot@master/';
   var JS = BASE + 'rive.js';
   var WASM = BASE + 'rive.wasm';
-  var RIV = BASE + 'rive-pilot.riv?v=20261201b';
+  var RIV = BASE + (mode === 'rive-sil' ? 'rive-pilot-sil.riv?v=20261201d' : 'rive-pilot.riv?v=20261201c');
 
   function boot() {
     var host = document.querySelector('.malo-boats');
