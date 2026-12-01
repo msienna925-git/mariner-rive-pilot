@@ -6,7 +6,7 @@
   if (window.__maloRivePilot) return;
   window.__maloRivePilot = true;
 
-  var BASE = 'https://cdn.jsdelivr.net/gh/msienna925-git/mariner-rive-pilot@master/';
+  var BASE = 'https://cdn.jsdelivr.net/gh/msienna925-git/mariner-rive-pilot@rive-20261201f/';
   var JS = BASE + 'rive.js';
   var WASM = BASE + 'rive.wasm';
   var RIV = BASE + (mode === 'rive-sil' ? 'rive-pilot-sil.riv?v=20261201d' : mode === 'rive-light' ? 'rive-pilot-light.riv?v=20261201f' : 'rive-pilot.riv?v=20261201c');
